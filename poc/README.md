@@ -8,7 +8,7 @@ design (the round PCB in `hardware/`), which will get its own case.
 `case/sensor-case.scad` is a parametric OpenSCAD model of a two-part case
 (base and push-fit lid) for:
 
-- the 8 × 24 hole stripboard ([layout](../docs/wiring.md#stripboard-layout-sensor-node))
+- the 8 × 24 hole stripboard ([layout](../docs/wiring.md#stripboard-layout-sensor-node), shown below)
 - a wired CR2032 holder
 - the STX882 transmitter on wires
 - a GY-21 or SHT40 breakout on wires
@@ -16,6 +16,8 @@ design (the round PCB in `hardware/`), which will get its own case.
 | Assembly (parts ghosted, lid lifted) | Base |
 |---|---|
 | ![Assembly](case/assembly.png) | ![Base](case/base.png) |
+
+![Stripboard layout](stripboard-layout.svg)
 
 ```
   sensor chamber   divider            electronics
