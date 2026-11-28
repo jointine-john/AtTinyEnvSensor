@@ -57,6 +57,7 @@ pio run -t upload && pio device monitor
 | `common/protocol.h` | Over-the-air packet format, shared by both ends |
 | `sensor-node/` | ATtiny85 firmware (bare avr-gcc via PlatformIO, no Arduino core) |
 | `receiver/` | ESP32 firmware (Arduino via PlatformIO) |
+| `digispark/` | Test node on a Digispark board, flashed over USB (see its [README](digispark/README.md)) |
 | `hardware/` | PCB schematic (EAGLE and KiCad) for EasyEDA, footprints, renders |
 | `test/` | PC test of the Manchester decoder against noisy, jittered signals |
 | `poc/` | Proof-of-concept extras for the stripboard build (3D-printable case) |
